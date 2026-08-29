@@ -362,3 +362,9 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 /SFML
+
+# CMake build output
+/build/
+
+# Player save file (written next to the game binary at runtime)
+savegame.dat
